@@ -31,7 +31,7 @@ Features:
  - onboarding flow
  - profile management
  - Deployed on Vercel + Render.
- - **[Finora — Live](https://finora-drab.vercel.app/)**
+ - **[Finora Live](https://finora-drab.vercel.app/)**
 
 ## 📊 GitHub Stats
 
