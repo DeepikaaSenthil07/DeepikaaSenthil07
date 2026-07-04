@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Deepikaa Senthil </h1>
 
 <p align="center">
-  <em>Computer Science Student · Software Developer · Exploring Machine Learning</em><br>
+  <em>Computer Science Student · Full Stack Developer · Exploring Machine Learning</em><br>
   📍 Madurai, Tamil Nadu, India
 </p>
 
@@ -21,6 +21,17 @@ A fully integrated music academy website built with HTML, CSS, and JavaScript.
 - Third-party backend Formspree (email) + Google Sheets (data logging)
 - Fully responsive across mobile, tablet, and desktop
 - **Live:** [DeepikaaSenthil07.github.io/lyra-music-academy](https://DeepikaaSenthil07.github.io/lyra-music-academy)
+### 💰 **[Finora](https://finora-drab.vercel.app/)** 
+A full stack personal finance tracker built with React, Node.js, Express, and MongoDB. 
+Features: 
+ - JWT authentication
+ - expense/income tracking
+ - budget management with real-time progress
+ - interactive Recharts visualizations
+ - onboarding flow
+ - profile management
+ - Deployed on Vercel + Render.
+ - **[Finora — Live](https://finora-drab.vercel.app/)**
 
 ## 📊 GitHub Stats
 
@@ -43,6 +54,9 @@ A fully integrated music academy website built with HTML, CSS, and JavaScript.
   &nbsp;
   <a href="https://DeepikaaSenthil07.github.io/lyra-music-academy">
     <img src="https://img.shields.io/badge/Live%20Project-Lyra%20Academy-12284b?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://finora-drab.vercel.app">
+    <img src="https://img.shields.io/badge/Live%20Project-Finora-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
 </p>
 
