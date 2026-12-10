@@ -13,7 +13,18 @@ I'm a Computer Science engineering student passionate about building meaningful 
 </p>
 
 ## 🚀 Projects
+### 🍽️ [Campus Food Court](https://food-court-self.vercel.app): Real-time Multi-College Food Ordering
+Order ahead, skip the queue, and collect only after the food court staff confirm the order is ready.
 
+- **Multi-tenant:** any college registers once and gets its own menu, staff and users. Roles come from the email domain.
+- **Real-time sync (Socket.IO):** stock changes, new orders and status updates reach every screen instantly.
+- **No overselling:** stock is reserved atomically in MongoDB and released if payment fails.
+- **Human-in-the-loop:** a timer estimates the wait, and staff confirm when the food is actually ready.
+- **Admin analytics:** revenue, peak hours, top items and feedback dashboards.
+
+`React` `Node.js` `Express` `MongoDB` `Socket.IO` `Tailwind CSS` `JWT` `Cloudinary`
+
+[🚀 Live Demo](https://food-court-self.vercel.app) · [💻 Source Code](https://github.com/DeepikaaSenthil07/food-court)
 ### 🎵 [Lyra Music Academy](https://DeepikaaSenthil07.github.io/lyra-music-academy)
 A fully integrated music academy website built with HTML, CSS, and JavaScript.
 - Interactive Course Finder Quiz with personalized recommendations
