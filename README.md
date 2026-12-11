@@ -13,6 +13,7 @@ I'm a Computer Science engineering student passionate about building meaningful 
 </p>
 
 ## 🚀 Projects
+
 ### 🍽️ [Campus Food Court](https://food-court-self.vercel.app): Real-time Multi-College Food Ordering
 Order ahead, skip the queue, and collect only after the food court staff confirm the order is ready.
 
@@ -25,6 +26,19 @@ Order ahead, skip the queue, and collect only after the food court staff confirm
 `React` `Node.js` `Express` `MongoDB` `Socket.IO` `Tailwind CSS` `JWT` `Cloudinary`
 
 [🚀 Live Demo](https://food-court-self.vercel.app) · [💻 Source Code](https://github.com/DeepikaaSenthil07/food-court)
+
+### 🏛️ [Atelier Aurum](https://your-site.vercel.app/): Luxury Interior-Architecture Website with In-Browser ML
+Watch a home get built as you scroll, change the light in a room from dawn to dusk, and analyze your own space with AI.
+
+- **Scroll-built house:** GSAP ScrollTrigger builds a home in five stages (foundation, structure, walls and roof, interiors, lighting) while an SVG floor plan draws itself and highlights rooms on hover.
+- **Dynamic lighting:** a time-of-day slider moves the sun, shifts the sky colour, casts a light beam and turns on the lamps. A before/after slider swaps floors, walls and upholstery.
+- **AI Studio, fully client-side:** palette extraction (k-means), furniture detection (COCO-SSD on TensorFlow.js), a colour-based style matcher and a regression-based budget estimator. Photos never leave the device.
+- **Estimate to enquiry:** the budget estimator prefills the contact form (Web3Forms) with the project size, finish and cost range.
+- **Responsive and accessible:** a sideways-scrolling project gallery with modals, a measuring-tape cursor, mobile layouts and `prefers-reduced-motion` support.
+
+`HTML5` `CSS3` `JavaScript` `Bootstrap` `GSAP` `TensorFlow.js` `COCO-SSD` `Web3Forms`
+
+[🚀 Live Demo](https://atelier-aurum.vercel.app) · [💻 Source Code](https://github.com/DeepikaaSenthil07/atelier-aurum)
 ### 🎵 [Lyra Music Academy](https://DeepikaaSenthil07.github.io/lyra-music-academy)
 A fully integrated music academy website built with HTML, CSS, and JavaScript.
 - Interactive Course Finder Quiz with personalized recommendations
