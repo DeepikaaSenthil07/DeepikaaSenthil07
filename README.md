@@ -27,7 +27,7 @@ Order ahead, skip the queue, and collect only after the food court staff confirm
 
 [🚀 Live Demo](https://food-court-self.vercel.app) · [💻 Source Code](https://github.com/DeepikaaSenthil07/food-court)
 
-### 🏛️ [Atelier Aurum](https://your-site.vercel.app/): Luxury Interior-Architecture Website with In-Browser ML
+### 🏛️ [Atelier Aurum](https://atelier-aurum.vercel.app): Luxury Interior-Architecture Website with In-Browser ML
 Watch a home get built as you scroll, change the light in a room from dawn to dusk, and analyze your own space with AI.
 
 - **Scroll-built house:** GSAP ScrollTrigger builds a home in five stages (foundation, structure, walls and roof, interiors, lighting) while an SVG floor plan draws itself and highlights rooms on hover.
